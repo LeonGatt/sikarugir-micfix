@@ -22,16 +22,16 @@ Symptoms this fixes:
 Requirements: a Sikarugir wrapper with a Wine 10/11 engine, and macOS microphone access
 for the wrapper (System Settings → Privacy & Security → Microphone).
 
-1. Download this repository (Code → Download ZIP, or a release) and unzip it.
+1. Download this repository (Code → Download ZIP) and unzip it. It already contains a
+   prebuilt universal `micfix.dylib` (Apple Silicon and Intel).
 2. Open Terminal, type `cd ` (with a space), drag the unzipped folder into the window
    and press Enter.
 3. Type `./install.sh ` (with a space), drag your wrapper from
    `~/Applications/Sikarugir/` into the window and press Enter.
 4. Start the wrapper and allow microphone access if macOS asks.
 
-If the script can't build `micfix.dylib`, macOS will offer to install the
-Xcode Command Line Tools. Accept and run the script again. Releases include a prebuilt
-universal `micfix.dylib` (Apple Silicon and Intel).
+To build `micfix.dylib` yourself instead, delete it and run `./build.sh` (needs the
+Xcode Command Line Tools; macOS offers to install them).
 
 If signing fails with **Permission denied**, open System Settings → Privacy & Security →
 **App Management**, allow Terminal, quit and reopen Terminal, and run the script again.
